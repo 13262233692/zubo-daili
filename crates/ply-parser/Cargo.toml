@@ -1,0 +1,18 @@
+[package]
+name = "ply-parser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "高性能 PLY 点云格式解析库，零拷贝，支持二进制格式"
+
+[dependencies]
+nom = { workspace = true }
+nom-supreme = { workspace = true }
+byteorder = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+bytes = { workspace = true }
+tracing = { workspace = true }
+lz4_flex = { workspace = true }
+parking_lot = { workspace = true }

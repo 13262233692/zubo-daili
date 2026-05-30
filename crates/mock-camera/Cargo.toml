@@ -1,0 +1,21 @@
+[package]
+name = "mock-camera"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "模拟深度相机阵列 - 生成测试用 PLY 点云流并通过组播发送"
+
+[dependencies]
+tokio = { workspace = true }
+rand = { workspace = true }
+byteorder = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+ply-parser = { path = "../ply-parser" }
+
+[[bin]]
+name = "mock-camera"
+path = "src/main.rs"

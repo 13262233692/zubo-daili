@@ -1,0 +1,40 @@
+[package]
+name = "stream-broker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Rust StreamBroker - 组播接收、点云流管理、WebRTC 分发"
+
+[dependencies]
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+warp = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_bytes = { workspace = true }
+ringbuf = { workspace = true }
+lz4_flex = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+metrics = { workspace = true }
+metrics-exporter-prometheus = { workspace = true }
+parking_lot = { workspace = true }
+flume = { workspace = true }
+uuid = { workspace = true }
+webrtc = { workspace = true }
+data-encoding = { workspace = true }
+bytes = { workspace = true }
+futures = { workspace = true }
+async-trait = { workspace = true }
+clap = { workspace = true }
+chrono = { workspace = true }
+rayon = { workspace = true }
+num_cpus = { workspace = true }
+ply-parser = { path = "../ply-parser" }
+
+[[bin]]
+name = "stream-broker"
+path = "src/main.rs"
